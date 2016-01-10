@@ -1,5 +1,3 @@
-# Embedding FtpServer in 5 minutes
-
 FtpServer is designed to be easily embedded into your application. Getting a basic server up and running is as simple as
 
 `FtpServerFactory serverFactory = new FtpServerFactory();`
