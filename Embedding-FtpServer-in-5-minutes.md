@@ -1,6 +1,6 @@
 FtpServer is designed to be easily embedded into your application. Getting a basic server up and running is as simple as
 
-`FtpServerFactory serverFactory = new FtpServerFactory();`
+**`FtpServerFactory serverFactory = new FtpServerFactory();`**
 
 `FtpServer server = serverFactory.createServer();`
 `// start the server`
