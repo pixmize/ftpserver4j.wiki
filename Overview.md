@@ -6,7 +6,7 @@ It is also an FTP application platform. We have developed a Java API to let you 
 
 To get started, have a look at one of our tutorials:
 
-* Embedding FtpServer in 5 minutes
+* [Embedding FtpServer in 5 minutes](https://github.com/pixmize/ftpserver/wiki/Embedding-FtpServer-in-5-minutes)
 * Running FtpServer stand-alone in 5 minutes
 
 You can also have a look at the documentation for how to configure FtpServer to suite your needs.
