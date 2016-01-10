@@ -2,10 +2,10 @@ FtpServer is designed to be easily embedded into your application. Getting a bas
 
 **`FtpServerFactory serverFactory = new FtpServerFactory();`**
 
-`FtpServer server = serverFactory.createServer();`
-`// start the server`
+**`FtpServer server = serverFactory.createServer();`**
+**`// start the server`**
 
-`server.start();`
+**`server.start();`**
 
 To get this running, you need the following JAR files in your classpath:
 
@@ -18,62 +18,62 @@ Now, you will probably like to configure the server for your specific needs. For
 
 Now, let's configure the port on which the default listener waits for connections.
 
-`FtpServerFactory serverFactory = new FtpServerFactory();`
+**`FtpServerFactory serverFactory = new FtpServerFactory();`**
 
-`ListenerFactory factory = new ListenerFactory();`
+**`ListenerFactory factory = new ListenerFactory();`**
 
 `// set the port of the listener`
 
-`factory.setPort(2221);`
+**`factory.setPort(2221);`**
 
 `// replace the default listener`
 
-`serverFactory.addListener("default", factory.createListener());`
+**`serverFactory.addListener("default", factory.createListener());`**
 
 `// start the server`
 
-`FtpServer server = serverFactory.createServer();`
+**`FtpServer server = serverFactory.createServer();`**
 
-`server.start();`
+**`server.start();`**
 
 Now, let's make it possible for a client to use FTPS (FTP over SSL) for the default listener.
 
-`FtpServerFactory serverFactory = new FtpServerFactory();`
+**`FtpServerFactory serverFactory = new FtpServerFactory();`**
 
-`ListenerFactory factory = new ListenerFactory();`
+**`ListenerFactory factory = new ListenerFactory();`**
 
 `// set the port of the listener`
 
-`factory.setPort(2221);`
+**`factory.setPort(2221);`**
 
 `// define SSL configuration`
 
-`SslConfigurationFactory ssl = new SslConfigurationFactory();`
+**`SslConfigurationFactory ssl = new SslConfigurationFactory();`**
 
-`ssl.setKeystoreFile(new File("src/test/resources/ftpserver.jks"));`
+**`ssl.setKeystoreFile(new File("src/test/resources/ftpserver.jks"));`**
 
-`ssl.setKeystorePassword("password");`
+**`ssl.setKeystorePassword("password");`**
 
 `// set the SSL configuration for the listener`
 
-`factory.setSslConfiguration(ssl.createSslConfiguration());`
+**`factory.setSslConfiguration(ssl.createSslConfiguration());`**
 
-`factory.setImplicitSsl(true);`
+**`factory.setImplicitSsl(true);`**
 
 `// replace the default listener`
 
-`serverFactory.addListener("default", factory.createListener());`
+**`serverFactory.addListener("default", factory.createListener());`**
 
-`PropertiesUserManagerFactory userManagerFactory = new PropertiesUserManagerFactory();`
+**`PropertiesUserManagerFactory userManagerFactory = new PropertiesUserManagerFactory();`**
 
-`userManagerFactory.setFile(new File("myusers.properties"));`
+**`userManagerFactory.setFile(new File("myusers.properties"));`**
 
-`serverFactory.setUserManager(userManagerFactory.createUserManager());`
+**`serverFactory.setUserManager(userManagerFactory.createUserManager());`**
 
 `// start the server`
 
-`FtpServer server = serverFactory.createServer();`
+**`FtpServer server = serverFactory.createServer();`**
 
-`server.start();`
+**`server.start();`**
 
 There you have it, that's the basics that you usually need. For more advanced features, have a look at our configuration documentation.
